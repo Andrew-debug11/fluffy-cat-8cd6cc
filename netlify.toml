@@ -32,3 +32,18 @@ status = 301
 from = "/blog/what-a-300-website-audit-tells-you/"
 to = "/blog/300-website-audit-vs-free-tool/"
 status = 301
+
+[[redirects]]
+from = "/blog/ai-for-hvac-companies-michigan/"
+to = "/blog/hvac-metro-detroit-ai/"
+status = 301
+
+[[redirects]]
+from = "/blog/ai-for-plumbing-companies-michigan/"
+to = "/ai-for-plumbing-companies-michigan/"
+status = 301
+
+[[redirects]]
+from = "/blog/respond-to-negative-google-reviews/"
+to = "/google-review-responder-metro-detroit/"
+status = 301
