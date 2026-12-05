@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Pricing for Social Media Management, Managed Automation, Audits &amp; One-Time Builds | Peninsulas AI" description="See Peninsulas AI pricing for monthly social media management and managed automation, plus audits and one-time builds." canonical="https://peninsulasai.com/pricing/" ogDescription="Pricing for social media management, managed automation, audits, and one-time builds from Peninsulas AI." active="pricing">
+<Base title="Pricing for Social Media Management, Custom Automation, Audits &amp; One-Time Builds | Peninsulas AI" description="See Peninsulas AI pricing for monthly social media management, custom automation builds, audits, and one-time builds." canonical="https://peninsulasai.com/pricing/" ogDescription="Pricing for social media management, custom automation builds, audits, and one-time builds from Peninsulas AI." active="pricing">
   <style is:global slot="head">
   /* HERO */
   .phero{padding:160px 0 20px;position:relative}
@@ -80,10 +80,14 @@ import Base from '../layouts/Base.astro';
   .build-note{margin-top:40px;color:var(--muted);font-size:0.95rem;line-height:1.7;max-width:62ch}
   .build-note strong{color:var(--ink);font-weight:600}
 
-  /* MONTHLY SERVICES */
-  .managed{grid-template-columns:repeat(3,minmax(0,1fr))}
+  /* CUSTOM AUTOMATION */
+  .managed{grid-template-columns:1fr;gap:24px}
   .managed .acta-wrap{margin-top:auto;padding-top:24px}
-  @media(max-width:900px){.managed{grid-template-columns:1fr}}
+  .managed .aprice{font-size:2.2rem}
+  .managed .mfee{font-family:var(--disp);font-weight:700;font-size:1.15rem;letter-spacing:0.01em;margin:10px 0 4px;color:var(--ink)}
+  .managed .mfee .per{font-size:0.9rem;color:var(--muted);font-weight:500}
+  .managed .api-card .aprice{font-size:2rem}
+  .managed .ideas{margin-top:8px;font-size:0.86rem;color:var(--muted);font-style:italic}
 
   /* TRAINING */
   .train{padding:36px 0}
@@ -155,25 +159,34 @@ import Base from '../layouts/Base.astro';
 <section id="managed">
   <div class="wrap">
     <div class="sec-head reveal">
-      <h2 class="sec-title">Managed Automation · Monthly</h2>
+      <div class="sec-kick">Custom Automation</div>
+      <h2 class="sec-title">Built for your shop</h2>
+      <p class="sec-lead">A one-time build, then ongoing management to keep it running. Both are priced to the scope of that specific build.</p>
     </div>
 
     <div class="audits managed">
       <div class="audit reveal">
-        <h3 class="aname">AP Pipeline Management</h3>
-        <div class="aprice">$395<span class="per">/mo</span></div>
-        <p>Every supplier invoice is captured, read, coded, and checked against supplier statements. Includes custom vendor parsers, statement reconciliation, and daily, weekly, and monthly reports.</p>
+        <h3 class="aname">Custom Automation Build</h3>
+        <div class="aprice">Typically $1,500–$3,500<span class="per"> per build</span></div>
+        <div class="mfee">Ongoing management: typically $149–$395<span class="per">/mo per build</span></div>
+        <p>The one-time build and the monthly management go together. The exact price of each depends on the build's scope.</p>
+        <div class="get">Examples of what a build can do</div>
+        <ul>
+          <li>Connect your field-service software to your preferred AI so you can ask it about revenue, open quotes and your schedule</li>
+          <li>Manage every invoice you receive by email: captured, read, coded and checked against supplier statements</li>
+        </ul>
+        <div class="get">Coming soon / ideas we can build</div>
+        <p class="ideas">Examples for trades shops, not live offerings yet.</p>
+        <ul>
+          <li>Scheduling and dispatch automation</li>
+          <li>Customer follow-up texts and emails after a job or quote</li>
+          <li>Parts and inventory tracking</li>
+          <li>Maintenance-plan renewal reminders</li>
+        </ul>
         <div class="acta-wrap"><a href="/contact/" class="acta line">Get Started</a></div>
       </div>
 
-      <div class="audit reveal">
-        <h3 class="aname">ServiceTitan MCP Connector Management</h3>
-        <div class="aprice">$295<span class="per">/mo</span></div>
-        <p>Ask Claude about revenue, close rates, open quotes, memberships, and schedule openings. We keep the connector working through ServiceTitan and Claude updates, maintain access and security, and support new questions as you need them.</p>
-        <div class="acta-wrap"><a href="/contact/" class="acta line">Get Started</a></div>
-      </div>
-
-      <div class="audit reveal">
+      <div class="audit api-card reveal">
         <h3 class="aname">API Access Basic</h3>
         <div class="aprice">$25<span class="per">/mo</span></div>
         <p>A basic API access package to run your connected AI tools.</p>
